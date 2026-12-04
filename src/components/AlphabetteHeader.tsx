@@ -695,11 +695,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                   <p className="text-[14.5px] leading-relaxed font-medium">
                     Lancement de l’abonnement payant le{' '}
                     <strong className="text-amber-500 font-bold">7 mai</strong> au tarif de{' '}
-                    <strong className="text-amber-500 font-bold">15 € / an pour une appli</strong>, ou{' '}
-                    <strong className="text-amber-500 font-bold">
-                      40 € / an pour toutes les applis
-                    </strong>{' '}
-                    de la suite Alphabette.
+                    <strong className="text-amber-500 font-bold">15 € / an par application</strong>, tarif unique.
                   </p>
                 </div>
                 <p className="text-[13px] text-slate-500 dark:text-slate-300 mb-[16px]">
