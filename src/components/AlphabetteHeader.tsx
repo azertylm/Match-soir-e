@@ -693,8 +693,8 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                 </div>
                 <div className="p-[14px] rounded-[14px] bg-amber-500/10 border border-amber-500/30 mb-[14px]">
                   <p className="text-[14.5px] leading-relaxed font-medium">
-                    Lancement de l’abonnement payant le{' '}
-                    <strong className="text-amber-500 font-bold">7 mai</strong> au tarif de{' '}
+                    Début de l’abonnement payant le{' '}
+                    <strong className="text-amber-500 font-bold"> 7 mai 2027</strong> au tarif de{' '}
                     <strong className="text-amber-500 font-bold">15 € / an par application</strong>, tarif unique.
                   </p>
                 </div>
