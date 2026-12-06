@@ -16,7 +16,7 @@ import {
   Wand2,
   X
 } from 'lucide-react';
-import { AlphabetteHeader, BigModeLevel } from './components/AlphabetteHeader';
+import type { BigModeLevel } from './components/AlphabetteHeader';
 import { SwipeDeck } from './components/SwipeDeck';
 import { VetoAndWheel } from './components/VetoAndWheel';
 import { TicketSoiree } from './components/TicketSoiree';
@@ -320,16 +320,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#faf8ff] dark:bg-[#110a22] text-slate-900 dark:text-[#f5f2ff] transition-colors">
-      {/* DOUBLE BARRE OBLIGATOIRE ALPHABETTE (Dimensions fixes en px, isolées du zoom rem) */}
-      <AlphabetteHeader
-        isDark={isDark}
-        onToggleDark={() => setIsDark((prev) => !prev)}
-        bigLevel={bigLevel}
-        onCycleBigLevel={handleCycleBigLevel}
-        onSetBigLevel={setBigLevel}
-        showBackButton={step !== 'setup'}
-        onBackHome={() => setStep('setup')}
-      />
+
 
       {/* CONTENU PRINCIPAL — S'agrandit intégralement sur les 3 niveaux BIG (Normal / BIG+ / BIG++) */}
       <main
