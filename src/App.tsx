@@ -138,6 +138,14 @@ export default function App() {
   });
 
   const [step, setStep] = useState<FlowStep>('setup');
+
+  // Bouton « retour à l'accueil » de la barre officielle Alphabette
+  useEffect(() => {
+    const barre = (window as unknown as { alphabetteBarre?: { retour?: (fn: (() => void) | null) => void } }).alphabetteBarre;
+    barre?.retour?.(step !== 'setup' ? () => setStep('setup') : null);
+    return () => barre?.retour?.(null);
+  }, [step]);
+
   const [activeCards, setActiveCards] = useState<IdeaCard[]>([]);
   const [p1Likes, setP1Likes] = useState<string[]>([]);
   const [p2Likes, setP2Likes] = useState<string[]>([]);
